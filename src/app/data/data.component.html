@@ -1,0 +1,155 @@
+<div class="container-fluid my-div">
+  <div class="row data77">
+    <p class="cloud77"><img src="https://www.controlsoftengg.in/images/logo.png" style="width: 150px; height: 50px;"></p>
+    <p style=" font-size: 20px; float:right; margin-top:-40px; margin-left:400px; ">𝐄𝐍𝐄𝐑𝐆𝐘 𝐌𝐀𝐍𝐀𝐆𝐄𝐌𝐄𝐍𝐓 𝐒𝐘𝐒𝐓𝐄𝐌</p>
+    <!-- <p class="cloud70"><img src="https://adventis.tech/wp-content/uploads/2019/07/Picture1.png" style="width: 200px; height: 45px; background-color: transparent;"></p> -->
+    <p class="cloud70"></p>
+    <!-- <p class="cloud70"><img [src]="adventislogo" style="width: 200px; height: 45px;"></p> -->
+  </div>
+    <div class="row data0">
+      <div class="col-4 weather4" >
+            <div class="weatherdata">
+             <p style="color: var(--chart-weather); font-size: 20px; margin-left: 10px;">𝐏𝐨𝐰𝐞𝐫 𝐌𝐨𝐧𝐢𝐭𝐨𝐫𝐢𝐧𝐠</p>
+             <p class="cloud10"><img src="https://cdn-icons-png.flaticon.com/512/7757/7757441.png" style="width: 50px; height: 50px;"></p>
+             
+             <p  style="color:#4CC45A;font-size: 80px; margin-left: 110px; margin-top: -50px;" [ngStyle]="{'color':getpower()}">{{modbuspower}}<span style="color:#FFBB2F;font-size: 80px;"><sup><span style="color:#FFBB2F;font-size: 40px; margin-left: -1px;">KW</span></sup></span></p>
+             <div>
+               <br>        
+             
+                <p class="cloud2"><img src="https://img.icons8.com/nolan/64/1A6DFF/C822FF/lightning-bolt.png" style="width: 30px; height: 30px;"><span style="color:red;font-size: 20px;margin-left: 4px;" [ngStyle]="{'color':getpower()}">{{modbuspower}}</span><span style="color:#FFBB2F;font-size: 20px;"> <sup><span style="color:#FFBB2F;font-size: 10px; margin-left: 1px;">KW</span></sup></span></p>
+               <p style="color:green;font-size: 10px;margin-left: 40px; margin-top: -25px;">𝐏𝐨𝐰𝐞𝐫</p>
+            
+           </div> 
+              <div class="cloud3">
+               <p class="cloud2"><img src="https://cdn-icons-png.flaticon.com/512/1741/1741629.png" style="width: 30px; height: 30px;"><span style="color:red;font-size: 20px;margin-left: 4px; " [ngStyle]="{'color': getvoltageColor()}">{{modbusvoltage}}</span><span style="color:#FFBB2F;font-size: 20px;"><sup><span style="color:#FFBB2F;font-size: 10px; margin-left: 1px;">V</span></sup></span></p>
+              <p style="color:green;font-size: 10px;margin-left: 40px; margin-top: -25px;">𝐕𝐨𝐥𝐭𝐚𝐠𝐞</p>
+            </div> 
+            <div class="cloud4">
+             <p class="cloud2"><img src="https://cdn-icons-png.flaticon.com/512/670/670816.png" style="width: 30px; height: 30px;"><span style="color:#4CC45A;font-size: 20px;">{{modbusfrequency}}</span><span style="color:#FFBB2F;font-size: 20px;"><sup><span style="color:#FFBB2F;font-size: 10px; margin-left: 1px;">Hz</span></sup></span></p>
+            <p style="color:green;font-size: 10px;margin-left: 40px; margin-top: -25px;">𝐅𝐫𝐞𝐪𝐮𝐞𝐧𝐜𝐲</p>
+          </div> 
+          <div class="cloud5">
+           <p class="cloud2"><img src="https://cdn-icons-png.flaticon.com/512/4797/4797053.png" style="width: 30px; height: 30px;"><span style="color:red;font-size: 20px; margin-left: 1px;" [ngStyle]="{'color': getcurrent()}">{{modbuscurrent}}</span><span style="color:#FFBB2F;font-size: 20px;"><sup><span style="color:#FFBB2F;font-size: 10px; margin-left: 1px;">A</span></sup></span></p>
+          <p style="color:green;font-size: 10px;margin-left: 40px; margin-top: -25px;">𝐂𝐮𝐫𝐫𝐞𝐧𝐭</p>
+        </div> 
+
+
+        </div> 
+       </div>
+       <div class="col-4 weather5">
+        <div class="weatherdata11" style="background-image:var(--background-image); " >
+           <p  style=" font-size: 20px; float:right;font-family: Algerian; text-shadow:2px green ; color:rgb(123, 0, 206)">{{currentDate| date}}</p>
+          </div> 
+       </div> 
+       <div class="col-4 weather6">
+        <div class="weatherdata">
+          <p style="color: var(--chart-weather); font-size: 20px; margin-left: 10px;">𝐂𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧 𝐌𝐨𝐧𝐢𝐭𝐨𝐫𝐢𝐧𝐠</p>
+          <p class="cloud10"><img src="https://cdn-icons-png.flaticon.com/512/4380/4380487.png" style="width: 50px; height: 50px;"></p>
+          
+          <p  style="color:#4CC45A;font-size: 80px; margin-left: 150px; margin-top: -50px;" [ngStyle]="{'color': getnoise()}">{{modbusnoise}}<span style="color:#FFBB2F;font-size: 80px;"><sup><span style="color:#FFBB2F;font-size: 40px; margin-left: -1px;">db</span></sup></span></p>
+          <div> 
+            <br>      
+          
+             <p class="cloud2"><img src="https://cdn-icons-png.flaticon.com/512/3747/3747259.png" style="width: 30px; height: 30px;"><span style="color:red;font-size: 20px;margin-left: 4px;" [ngStyle]="{'color': getnoise()}">{{modbusnoise}}</span><span style="color:#FFBB2F;font-size: 20px;"> <sup><span style="color:#FFBB2F;font-size: 10px; margin-left: 1px;">db</span></sup></span></p>
+            <p style="color:green;font-size: 10px;margin-left: 40px; margin-top: -25px;">𝐍𝐨𝐢𝐬𝐞</p>
+         
+        </div> 
+           <div class="cloud6">
+            <p class="cloud2"><img src="https://cdn-icons-png.flaticon.com/512/2096/2096087.png" style="width: 30px; height: 30px;"><span style="color:red;font-size: 20px;margin-left: 4px;  "  [ngStyle]="{'color': gettemperatureColor()}">{{modbustemperature}}</span><span style="color:#FFBB2F;font-size: 20px;">° <sup><span style="color:#FFBB2F;font-size: 10px; margin-left: -5px;">𝐂</span></sup></span></p>
+           <p style="color:green;font-size: 10px;margin-left: 40px; margin-top: -25px;">𝐓𝐞𝐦𝐩𝐞𝐫𝐚𝐭𝐮𝐫𝐞</p>
+         </div> 
+         <div class="cloud4">
+          <p class="cloud2"><img src="https://cdn-icons-png.flaticon.com/512/4005/4005754.png" style="width: 30px; height: 30px;"><span style="color:#4CC45A;font-size: 20px;">{{modbushumidity}}</span><span style="color:#FFBB2F;font-size: 20px;"><sup><span style="color:#FFBB2F;font-size: 10px; margin-left: 1px;">Hz</span></sup></span></p>
+         <p style="color:green;font-size: 10px;margin-left: 35px; margin-top: -25px;">𝐇𝐮𝐦𝐢𝐝𝐢𝐭𝐲</p>
+       </div> 
+       <div class="cloud7">
+        <p class="cloud2"><img src="https://cdn-icons-png.flaticon.com/512/8338/8338864.png" style="width: 30px; height: 30px;"><span style="color:red;font-size: 20px; margin-left: 1px;" [ngStyle]="{'color': getvibration()}">{{modbusvibration}}</span><span style="color:#FFBB2F;font-size: 20px;"><sup><span style="color:#FFBB2F;font-size: 10px; margin-left: -1px;">mm/s</span></sup></span></p>
+       <p style="color:green;font-size: 10px;margin-left: 40px; margin-top: -25px;">𝐕𝐢𝐛𝐫𝐚𝐭𝐢𝐨𝐧</p>
+     </div> 
+          </div> 
+       </div> 
+  
+    </div>
+    <div class="row data1">
+
+      <div class="col-4 weather4">
+        <div class="weatherdata5" >
+            <highcharts-chart 
+            [Highcharts]="Highcharts" 
+            [options]="powerfactor"
+            [(update)]="updateFlag"
+            >
+           </highcharts-chart>
+
+        </div> 
+       </div>
+       <div class="col-4 weather5">
+          <div class="weatherdata5">
+          <highcharts-chart 
+          [Highcharts]="Highcharts" 
+          [options]="gaugeOptions1"
+          [(update)]="updateFlag"
+          >
+         </highcharts-chart>
+          </div> 
+       </div> 
+       <div class="col-4 weather6">
+          <div class="weatherdata5" >
+            <highcharts-chart 
+            [Highcharts]="Highcharts" 
+            [options]="temperature"
+            [(update)]="updateFlag"
+   
+            >
+         </highcharts-chart>
+          </div> 
+       </div> 
+    </div>
+    <div class="row data2">
+      <div class="col-4 weather4">
+        <div class="weatherdata5">
+          <highcharts-chart 
+          [Highcharts]="Highcharts" 
+          [options]="voltagechart"
+          [(update)]="updateFlag"
+          >
+         </highcharts-chart>
+        </div>
+       </div>
+       <div class="col-4 weather10">
+        <div class="weatherdata10">
+          <!-- <br> -->
+
+          <p  style="color: var(--chart-weather); font-size: 18px; margin-left: 10px;" >Power Factor</p>
+          <p class="cloud"><img src="https://static.wixstatic.com/media/ce645a_afb3f0096fe542e698e8080c3c6cc233~mv2.png/v1/crop/x_6,y_6,w_1353,h_1353/fill/w_320,h_320,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/ICON_PF.png" style="width: 50px; height: 50px;"></p>
+          
+          <p  style="color:green;font-size: 70px; margin-left: 150px; margin-top: -45px;"  [ngStyle]="{'color': getpowerfactor()}">{{modbuspowerfactor}}<span style="color:#FFBB2F;font-size: 80px;"><sup><span style="color:#FFBB2F;font-size: 40px; margin-left: -1px;"></span></sup></span></p>
+
+        <br>
+
+        <p style="color: var(--chart-weather); font-size: 18px; margin-left: 10px;">Frequency</p>
+        <p class="cloud"><img src="https://cdn-icons-png.flaticon.com/512/992/992349.png" style="width: 50px; height: 50px;"></p>
+        
+        <p  style="color:#4CC45A;;font-size: 70px; margin-left: 150px; margin-top: -45px;">{{modbusfrequency}}<span style="color:#FFBB2F;font-size: 80px;"><sup><span style="color:#FFBB2F;font-size: 40px; margin-left: -1px;">Hz</span></sup></span></p>
+
+        <div>
+
+      </div> 
+     </div> 
+       </div> 
+       <div class="col-4 weather6">
+        <div class="weatherdata" style="background-color:var(--chart-backgroundColor)">
+
+          <highcharts-chart 
+          [Highcharts]="Highcharts" 
+          [options]="Speeedometer1"
+          [(update)]="updateFlag">
+         </highcharts-chart>
+   
+        </div> 
+       </div> 
+    </div>
+    <!-- <div class="row data76"></div> -->
+</div>
+
+

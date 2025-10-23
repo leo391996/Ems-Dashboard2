@@ -1,0 +1,284 @@
+.my-div {
+    width: 100%;
+    height: 100%;
+    /* margin: 0.px; */
+    margin-top: 0px;
+    /* margin-right: -5px; */
+    border: 2px solid #555;
+  }
+.data{
+     height: 220px;
+}
+.data0{
+    margin-top: -5px;
+    height: 200px;
+    width:100%;
+    background-color: var(--color-bg);
+}
+.data1{
+    margin-top: 5px;
+    height: 230px;
+    width:100%;
+    background-color: var(--color-bg);
+  }
+.data2{
+    height: 210px;
+    width:100%;
+    background-color: var(--color-bg);
+    margin-top: 5px;
+}
+.data3{
+    height: 250px;
+    width:100%;
+    margin-top: -40px;
+    background-color: #1ad617;
+}
+.data76{
+    margin-top: 5px;
+    height:40px;
+    width:100%;
+    /* background-color: var(--color-bg); */
+    background-color: red;
+}
+.data77{
+    margin-top: 0px;
+    margin: auto 0px;
+    height:55px;
+    width:100%;
+    /* background-color: var(--color-bg); */
+    /* background-color: #c4e5ff; */
+     background-color: var(--title-backgroundColor);    /* background-color: white; */
+}
+.weather{
+    padding:0px;
+    background-color: var(--color-bg);
+}
+.weather1{
+    padding:0px;
+    background-color: var(--color-bg);
+}
+.weatherdata{
+    width:385px;
+    height:200px;
+    margin-left: 0px;
+    margin-right: 5px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+    background-color: var(--chart-backgroundColor);
+}
+.weatherdata10{
+    width:385px;
+    height:210px;
+    margin-left: 0px;
+    margin-right: 5px;
+    margin-top: -10px;
+    margin-bottom: 5px;
+    background-color: var(--chart-backgroundColor);
+}
+.weatherdata21{
+    width:385px;
+    height:220px;
+    margin-left: 0px;
+    margin-right: 15px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+    background-color: var(--chart-backgroundColor);
+}
+.weatherdata11{
+    width:385px;
+    height:200px;
+    margin-left: 0px;
+    margin-right: 5px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+    background-color: var(--chart-backgroundColor);
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: block;
+    background-size: 100%;
+}
+.cloud{
+    margin-left: 60px;
+}
+.cloud2{
+    color:red;
+    margin-top: 30px;
+    margin-left: 5px;
+}
+.cloud1{
+    margin-left: 170px;
+    margin-top: 15px;
+}
+.cloud3{
+    margin-left: 190px;
+    margin-top: -65px;
+}
+.cloud6{
+    margin-left: 190px;
+    margin-top: -65px;
+}
+.cloud4{
+    margin-left: 290px;
+    margin-top: -68px;
+}
+.cloud5{
+    margin-left: 90px;
+    margin-top: -68px;
+}
+  .cloud7{
+    margin-left: 92px;
+    margin-top: -68px;
+  }
+.weatherdata1{
+    height:220px;
+    margin-left: -10px;
+    margin-right: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    background-color: var(--color-weatherdata1);
+    background-image:url("src/app/images/machine.jpg");
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: block;
+    background-size: 100%;
+}
+.weatherdata2{
+    height:220px;
+    margin-left: -20px;
+    margin-right: 5px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    background-color: var(--chart-backgroundColor);
+}
+.temp1{
+    position: absolute;
+    width: 160px;
+    height: 70px;
+    margin-left: 10px;
+    margin-top: 50px;
+    background-color: #448FD7;
+    filter: brightness(150%);
+    border-radius: 15px;
+}
+.temp2{
+    position: absolute;
+    width: 160px;
+    height: 70px;
+    margin-left: 190px;
+    margin-top: 50px;
+    background-color: #6A7CCE;
+    filter: brightness(150%);
+    border-radius: 15px;
+}
+@media only screen and (max-width: 600px) {
+    .my-div {
+      width: 100%;
+    }
+}
+@media only screen and (min-width: 600px) {
+    .my-div {
+      width: 100%;
+    }
+}
+.set {
+    margin-bottom: 30px;
+    display: grid;
+    grid-gap: 30px;
+    grid-template-columns: repeat(autofit,1fr);
+    justify-content: space-evenly;
+  
+    grid-template-areas: 
+                        " a " 
+                        " b "
+                        " c "
+}
+#video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-top: 20px;
+    min-height: 20px;
+    z-index: 1;
+    margin-left:-200px;
+}
+.video{
+    margin-left: -370px;
+    width:300%;
+    height:180px;
+}
+.weather4{
+    margin-top: 5px;
+    background-color: 'var(--chart-backgroundColor)';
+}
+.weather5{
+    margin-top: 5px;
+    height: 210px;
+    /* padding-bottom:10px; */
+}
+.weather10{
+    margin-top: 15px;
+}
+.weather6{
+    margin-top: 5px;
+  }
+.modal-content{
+    height: 230px;
+    margin-left: -5px;
+    background-color: var(--chart-backgroundColor);
+}
+.weatherdata6{
+    height:230px;
+    width:385px;
+    margin-left: -5px;
+    margin-right: 5px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+    background-color: var(--chart-backgroundColor);
+}
+.weatherdata6{
+    background-color: 'var(--chart-backgroundColor)';
+}
+.weather14{
+    margin-top: 10px;
+    margin-left: 10px;
+    background-color: 'var(--chart-backgroundColor)';
+}
+.weather15{
+    margin-top: 10px;
+    margin-left: 5px;
+    background-color: 'var(--chart-backgroundColor)';
+}
+.weather16{
+    margin-top: 0px;
+    margin-left: 0px;
+    background-color: 'var(--chart-backgroundColor)';
+}
+.cloud10{
+    margin-left: 60px;
+    margin-top:30px;
+}
+.cloud77{
+    float:left;
+    margin:auto 0px;
+}
+.cloud70{
+    float:right;
+    margin-top:-53px;
+    margin-left:950px;
+    /* margin:auto 0px; */
+    background: none;
+    width: 200px;
+    height: 50px;
+    cursor: pointer;
+    background-image: url("../assets/images/adventis_logo-removebg.png");
+    background-size: 97%;
+    background-repeat: no-repeat;
+    background-position: center; 
+    /* background-color: #1ad617; */
+
+}
+  

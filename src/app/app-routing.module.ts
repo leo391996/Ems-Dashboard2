@@ -1,7 +1,12 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-
-const routes: Routes = [];
+import { AppComponent } from './app.component';
+import { DataComponent } from './data/data.component';
+const routes: Routes = [
+  {path:'main',component:AppComponent},
+  {path:'Home',component:DataComponent},
+  {path: '**', component: DataComponent}
+];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
